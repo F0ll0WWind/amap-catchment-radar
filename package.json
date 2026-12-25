@@ -1,0 +1,23 @@
+{
+  "name": "area-flow-diagnosis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "区域人群流向与机会诊断 — 2026 高德空间智能开发者大赛 形式 B 作品",
+  "type": "commonjs",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test test/diagnose.test.js",
+    "check:amap": "node scripts/check-amap.js",
+    "check:qianyu": "node scripts/check-qianyu.js",
+    "build:doc": "python scripts/build-docx.py",
+    "seed:presets": "node scripts/seed-presets.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

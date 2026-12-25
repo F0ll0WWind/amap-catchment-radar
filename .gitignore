@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+shot*.png
+.DS_Store
+npm-debug.log*
+# Local probe & quota usage artifacts
+data/crowd-probe-last.json
+data/qianyu-usage.json
+data/*.tmp
+# 运行期缓存与快照：部署时用 scp 同步或在服务器执行 npm run seed:presets 生成，不进公开仓库
+data/plans/
+data/qianyu-cache.json
